@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+secrets/
+
+# Runtime state
+*.log
+*.json.1
+*.json.2
+
+# Docker volumes (if stored locally)
+wazuh-indexer-data/
+wazuh_etc/
+msp_state/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.cdb
+
+# SSL private keys (sensitive)
+config/wazuh_indexer_ssl_certs/*-key.pem
+config/wazuh_indexer_ssl_certs/*.key
+
+# Claude context
+.claude/
